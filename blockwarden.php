@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       BlockWarden: Stop Fake Accounts and Login Attacks for WooCommerce
- * Plugin URI:        https://github.com/hoseniqbal/blockwarden
+ * Plugin URI:        https://wardenplugins.com/plugins/blockwarden/
  * Description:       Stops bot sign-ups, password guessing and lost password floods on WooCommerce My Account with an invisible pass. No CAPTCHA. Cleans up fake customer accounts.
  * Version:           1.0.0
  * Requires at least: 6.2
